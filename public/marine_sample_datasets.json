@@ -1,0 +1,852 @@
+{
+  "metadata": {
+    "platform": "CMLRE Marine Data Platform",
+    "version": "1.0",
+    "created_date": "2025-01-20",
+    "description": "Standardized sample datasets for marine research prototype",
+    "coordinate_system": "WGS84",
+    "data_sources": ["NOAA", "OBIS", "NCBI GenBank", "FishBase", "Indian Ocean Data"]
+  },
+  
+  "standardized_schema": {
+    "common_fields": {
+      "id": "Unique identifier",
+      "timestamp": "ISO 8601 datetime",
+      "latitude": "Decimal degrees",
+      "longitude": "Decimal degrees",
+      "depth_m": "Depth in meters",
+      "data_source": "Origin of data",
+      "quality_flag": "Data quality indicator (A=Excellent, B=Good, C=Fair, D=Poor)"
+    }
+  },
+
+  "datasets": {
+    "1_oceanographic_data": {
+      "description": "CTD (Conductivity-Temperature-Depth) profiles from Arabian Sea",
+      "format": "Standardized JSON",
+      "sample_count": 10,
+      "data": [
+        {
+          "id": "CTD_AS_001",
+          "timestamp": "2024-03-15T08:30:00Z",
+          "latitude": 15.2834,
+          "longitude": 73.9673,
+          "depth_m": 10,
+          "temperature_celsius": 28.5,
+          "salinity_psu": 35.2,
+          "dissolved_oxygen_ml_l": 4.8,
+          "chlorophyll_a_mg_m3": 2.1,
+          "turbidity_ntu": 1.2,
+          "ph": 8.1,
+          "station_name": "Arabian Sea Station A1",
+          "cruise_id": "CMLRE_2024_01",
+          "data_source": "CMLRE CTD Survey",
+          "quality_flag": "A"
+        },
+        {
+          "id": "CTD_AS_002",
+          "timestamp": "2024-03-15T09:45:00Z",
+          "latitude": 15.2834,
+          "longitude": 73.9673,
+          "depth_m": 50,
+          "temperature_celsius": 26.8,
+          "salinity_psu": 35.4,
+          "dissolved_oxygen_ml_l": 4.2,
+          "chlorophyll_a_mg_m3": 1.8,
+          "turbidity_ntu": 0.9,
+          "ph": 8.0,
+          "station_name": "Arabian Sea Station A1",
+          "cruise_id": "CMLRE_2024_01",
+          "data_source": "CMLRE CTD Survey",
+          "quality_flag": "A"
+        },
+        {
+          "id": "CTD_AS_003",
+          "timestamp": "2024-03-16T07:20:00Z",
+          "latitude": 14.9876,
+          "longitude": 74.1234,
+          "depth_m": 25,
+          "temperature_celsius": 27.3,
+          "salinity_psu": 35.1,
+          "dissolved_oxygen_ml_l": 4.5,
+          "chlorophyll_a_mg_m3": 2.3,
+          "turbidity_ntu": 1.1,
+          "ph": 8.2,
+          "station_name": "Arabian Sea Station B2",
+          "cruise_id": "CMLRE_2024_01",
+          "data_source": "CMLRE CTD Survey",
+          "quality_flag": "A"
+        },
+        {
+          "id": "CTD_BOB_004",
+          "timestamp": "2024-04-10T11:15:00Z",
+          "latitude": 13.0827,
+          "longitude": 80.2707,
+          "depth_m": 15,
+          "temperature_celsius": 29.1,
+          "salinity_psu": 34.8,
+          "dissolved_oxygen_ml_l": 5.1,
+          "chlorophyll_a_mg_m3": 3.2,
+          "turbidity_ntu": 1.5,
+          "ph": 8.3,
+          "station_name": "Bay of Bengal Station C1",
+          "cruise_id": "CMLRE_2024_02",
+          "data_source": "CMLRE CTD Survey",
+          "quality_flag": "B"
+        },
+        {
+          "id": "CTD_BOB_005",
+          "timestamp": "2024-04-10T14:30:00Z",
+          "latitude": 13.0827,
+          "longitude": 80.2707,
+          "depth_m": 100,
+          "temperature_celsius": 23.4,
+          "salinity_psu": 35.0,
+          "dissolved_oxygen_ml_l": 3.8,
+          "chlorophyll_a_mg_m3": 0.9,
+          "turbidity_ntu": 0.6,
+          "ph": 7.9,
+          "station_name": "Bay of Bengal Station C1",
+          "cruise_id": "CMLRE_2024_02",
+          "data_source": "CMLRE CTD Survey",
+          "quality_flag": "A"
+        }
+      ]
+    },
+
+    "2_fisheries_data": {
+      "description": "Commercial fishing vessel data and catch records",
+      "format": "Standardized JSON",
+      "sample_count": 10,
+      "data": [
+        {
+          "id": "FISH_001",
+          "timestamp": "2024-05-20T06:00:00Z",
+          "latitude": 15.4909,
+          "longitude": 73.8278,
+          "vessel_id": "IND_V_12345",
+          "vessel_name": "Matsya Sagar",
+          "species_scientific": "Katsuwonus pelamis",
+          "species_common": "Skipjack Tuna",
+          "catch_weight_kg": 450.5,
+          "fishing_duration_hours": 8.5,
+          "fishing_method": "Purse Seine",
+          "sea_surface_temp_c": 28.2,
+          "vessel_length_m": 24.5,
+          "crew_size": 12,
+          "port_origin": "New Mangalore",
+          "data_source": "Vessel Monitoring System",
+          "quality_flag": "A"
+        },
+        {
+          "id": "FISH_002",
+          "timestamp": "2024-05-21T05:30:00Z",
+          "latitude": 12.9141,
+          "longitude": 74.8560,
+          "vessel_id": "IND_V_67890",
+          "vessel_name": "Ocean Explorer",
+          "species_scientific": "Thunnus albacares",
+          "species_common": "Yellowfin Tuna",
+          "catch_weight_kg": 320.8,
+          "fishing_duration_hours": 6.2,
+          "fishing_method": "Long Line",
+          "sea_surface_temp_c": 27.8,
+          "vessel_length_m": 18.3,
+          "crew_size": 8,
+          "port_origin": "Cochin",
+          "data_source": "Vessel Monitoring System",
+          "quality_flag": "A"
+        },
+        {
+          "id": "FISH_003",
+          "timestamp": "2024-06-02T04:45:00Z",
+          "latitude": 11.2588,
+          "longitude": 75.7804,
+          "vessel_id": "IND_V_11111",
+          "vessel_name": "Blue Waters",
+          "species_scientific": "Rastrelliger kanagurta",
+          "species_common": "Indian Mackerel",
+          "catch_weight_kg": 180.3,
+          "fishing_duration_hours": 4.5,
+          "fishing_method": "Ring Seine",
+          "sea_surface_temp_c": 26.9,
+          "vessel_length_m": 15.2,
+          "crew_size": 6,
+          "port_origin": "Calicut",
+          "data_source": "Vessel Monitoring System",
+          "quality_flag": "B"
+        },
+        {
+          "id": "FISH_004",
+          "timestamp": "2024-06-15T07:20:00Z",
+          "latitude": 13.6288,
+          "longitude": 79.4192,
+          "vessel_id": "IND_V_22222",
+          "vessel_name": "Sea Harvester",
+          "species_scientific": "Penaeus monodon",
+          "species_common": "Giant Tiger Prawn",
+          "catch_weight_kg": 95.7,
+          "fishing_duration_hours": 12.0,
+          "fishing_method": "Trawl Net",
+          "sea_surface_temp_c": 29.3,
+          "vessel_length_m": 20.1,
+          "crew_size": 10,
+          "port_origin": "Chennai",
+          "data_source": "Vessel Monitoring System",
+          "quality_flag": "A"
+        },
+        {
+          "id": "FISH_005",
+          "timestamp": "2024-06-28T03:15:00Z",
+          "latitude": 8.5241,
+          "longitude": 76.9366,
+          "vessel_id": "IND_V_33333",
+          "vessel_name": "Coastal Pride",
+          "species_scientific": "Sardinella longiceps",
+          "species_common": "Oil Sardine",
+          "catch_weight_kg": 850.2,
+          "fishing_duration_hours": 5.5,
+          "fishing_method": "Purse Seine",
+          "sea_surface_temp_c": 27.1,
+          "vessel_length_m": 22.8,
+          "crew_size": 14,
+          "port_origin": "Trivandrum",
+          "data_source": "Vessel Monitoring System",
+          "quality_flag": "A"
+        }
+      ]
+    },
+
+    "3_taxonomy_data": {
+      "description": "Marine species taxonomic classification and morphological data",
+      "format": "Standardized JSON",
+      "sample_count": 10,
+      "data": [
+        {
+          "id": "TAX_001",
+          "timestamp": "2024-07-10T12:00:00Z",
+          "latitude": 15.2993,
+          "longitude": 74.1240,
+          "species_id": "CMLRE_SP_001",
+          "scientific_name": "Lutjanus argentimaculatus",
+          "common_name": "Mangrove Red Snapper",
+          "kingdom": "Animalia",
+          "phylum": "Chordata",
+          "class": "Actinopterygii",
+          "order": "Perciformes",
+          "family": "Lutjanidae",
+          "genus": "Lutjanus",
+          "species": "argentimaculatus",
+          "length_cm": 45.3,
+          "weight_g": 1250.0,
+          "otolith_length_mm": 12.8,
+          "otolith_width_mm": 8.2,
+          "otolith_shape_factor": 0.64,
+          "conservation_status": "Least Concern",
+          "habitat_type": "Coral Reef",
+          "depth_range_m": "5-120",
+          "specimen_collected": true,
+          "collector_name": "Dr. Marine Biologist",
+          "data_source": "CMLRE Taxonomy Survey",
+          "quality_flag": "A"
+        },
+        {
+          "id": "TAX_002",
+          "timestamp": "2024-07-12T09:30:00Z",
+          "latitude": 12.9716,
+          "longitude": 74.7946,
+          "species_id": "CMLRE_SP_002",
+          "scientific_name": "Epinephelus malabaricus",
+          "common_name": "Malabar Grouper",
+          "kingdom": "Animalia",
+          "phylum": "Chordata",
+          "class": "Actinopterygii",
+          "order": "Perciformes",
+          "family": "Serranidae",
+          "genus": "Epinephelus",
+          "species": "malabaricus",
+          "length_cm": 62.1,
+          "weight_g": 2850.0,
+          "otolith_length_mm": 18.5,
+          "otolith_width_mm": 12.3,
+          "otolith_shape_factor": 0.66,
+          "conservation_status": "Near Threatened",
+          "habitat_type": "Rocky Reef",
+          "depth_range_m": "10-150",
+          "specimen_collected": true,
+          "collector_name": "Dr. Fish Taxonomy",
+          "data_source": "CMLRE Taxonomy Survey",
+          "quality_flag": "A"
+        },
+        {
+          "id": "TAX_003",
+          "timestamp": "2024-07-15T14:45:00Z",
+          "latitude": 13.3379,
+          "longitude": 80.1726,
+          "species_id": "CMLRE_SP_003",
+          "scientific_name": "Scylla serrata",
+          "common_name": "Giant Mud Crab",
+          "kingdom": "Animalia",
+          "phylum": "Arthropoda",
+          "class": "Malacostraca",
+          "order": "Decapoda",
+          "family": "Portunidae",
+          "genus": "Scylla",
+          "species": "serrata",
+          "length_cm": 18.7,
+          "weight_g": 450.0,
+          "carapace_width_mm": 152.3,
+          "carapace_length_mm": 98.7,
+          "chelae_length_mm": 87.5,
+          "conservation_status": "Data Deficient",
+          "habitat_type": "Mangrove Estuary",
+          "depth_range_m": "0-25",
+          "specimen_collected": true,
+          "collector_name": "Dr. Crustacean Expert",
+          "data_source": "CMLRE Taxonomy Survey",
+          "quality_flag": "B"
+        }
+      ]
+    },
+
+    "4_edna_data": {
+      "description": "Environmental DNA sequences and species identification",
+      "format": "Standardized JSON",
+      "sample_count": 10,
+      "data": [
+        {
+          "id": "EDNA_001",
+          "timestamp": "2024-08-05T10:00:00Z",
+          "latitude": 15.4909,
+          "longitude": 73.8278,
+          "sample_id": "WS_AS_001",
+          "sample_type": "Water",
+          "depth_m": 5,
+          "sequence_id": "COI_001",
+          "gene_marker": "COI",
+          "sequence_length": 658,
+          "dna_sequence": "ATGTTCGGTCAACAAACCACAAAGACATTGGAACACTATATTTCATTTTTGGTGCATGAGCAGGAATAGTAGGAACAGCTCTAAGCCTCCTAATTCGAGCCGAACTAGGTCAACCTGGAACCCTCCTAGGAGATGACCAGATCTATAACGTAATTGTTACCGCCCACGCTTTTGTAATAATTTTTTTCATAGTAATACCAATTATAAT",
+          "matched_species": "Katsuwonus pelamis",
+          "species_common_name": "Skipjack Tuna",
+          "confidence_score": 0.98,
+          "blast_evalue": "2e-145",
+          "identity_percentage": 99.2,
+          "ncbi_accession": "KF123456",
+          "environmental_conditions": {
+            "water_temp_c": 28.5,
+            "salinity_psu": 35.2,
+            "ph": 8.1
+          },
+          "data_source": "CMLRE eDNA Survey",
+          "quality_flag": "A"
+        },
+        {
+          "id": "EDNA_002",
+          "timestamp": "2024-08-06T08:30:00Z",
+          "latitude": 12.9141,
+          "longitude": 74.8560,
+          "sample_id": "WS_AS_002",
+          "sample_type": "Water",
+          "depth_m": 12,
+          "sequence_id": "16S_001",
+          "gene_marker": "16S rRNA",
+          "sequence_length": 582,
+          "dna_sequence": "GCCTAAACACATGCAAGTCGAACGGTAACAGGAAGCAGCTTGCTGCTTTGCTGACGAGTGGCGGACGGGTGAGTAATGTCTGGGAAACTGCCTGATGGAGGGGGATAACTACTGGAAACGGTAGCTAATACCGCATAATGTCGCAAGACCAAAGAGGGGGACCTTCGGGCCTCTTGCCATCGGATGTGCCCAGATGGGATTAGCTAGTAGGTGGGGTAAT",
+          "matched_species": "Thunnus albacares",
+          "species_common_name": "Yellowfin Tuna",
+          "confidence_score": 0.95,
+          "blast_evalue": "1e-128",
+          "identity_percentage": 97.8,
+          "ncbi_accession": "JX234567",
+          "environmental_conditions": {
+            "water_temp_c": 27.8,
+            "salinity_psu": 35.4,
+            "ph": 8.0
+          },
+          "data_source": "CMLRE eDNA Survey",
+          "quality_flag": "A"
+        },
+        {
+          "id": "EDNA_003",
+          "timestamp": "2024-08-08T11:15:00Z",
+          "latitude": 13.0827,
+          "longitude": 80.2707,
+          "sample_id": "SED_BOB_001",
+          "sample_type": "Sediment",
+          "depth_m": 25,
+          "sequence_id": "COI_002",
+          "gene_marker": "COI",
+          "sequence_length": 645,
+          "dna_sequence": "ATGGCACACTTATATTTTATTTTTGGAGCCTGAGCAGGAATAGTAGGAACAGCCCTAAGCCTCCTAATTCGTGCCGAACTAAGCCAACCTGGGTCGCTCCTAGGAGATGACCAAATTTATAACGTAATTGTTACTGCTCACGCTTTTGTAATAATTTTTTTCATAGTTATACCTGTAATAATTGGAGGATTTGGAAACTGACTTGTACCCTTAAT",
+          "matched_species": "Penaeus monodon",
+          "species_common_name": "Giant Tiger Prawn",
+          "confidence_score": 0.92,
+          "blast_evalue": "5e-119",
+          "identity_percentage": 96.3,
+          "ncbi_accession": "HQ345678",
+          "environmental_conditions": {
+            "water_temp_c": 29.1,
+            "salinity_psu": 34.8,
+            "ph": 8.3
+          },
+          "data_source": "CMLRE eDNA Survey",
+          "quality_flag": "B"
+        }
+      ]
+    },
+
+    "5_biodiversity_data": {
+      "description": "Marine biodiversity indices and species abundance data",
+      "format": "Standardized JSON",
+      "sample_count": 10,
+      "data": [
+        {
+          "id": "BIO_001",
+          "timestamp": "2024-09-10T07:00:00Z",
+          "latitude": 15.3173,
+          "longitude": 74.0894,
+          "site_id": "CORAL_REEF_01",
+          "habitat_type": "Coral Reef",
+          "depth_m": 15,
+          "survey_area_m2": 100,
+          "total_species_count": 47,
+          "total_individual_count": 382,
+          "shannon_diversity_index": 3.42,
+          "simpson_diversity_index": 0.89,
+          "pielou_evenness": 0.76,
+          "dominant_species": "Pomacentrus caeruleus",
+          "dominant_species_abundance": 67,
+          "rare_species_count": 12,
+          "endemic_species_count": 3,
+          "threatened_species_count": 2,
+          "survey_method": "Visual Census",
+          "visibility_m": 18,
+          "current_strength": "Moderate",
+          "coral_coverage_percent": 65,
+          "data_source": "CMLRE Biodiversity Survey",
+          "quality_flag": "A"
+        },
+        {
+          "id": "BIO_002",
+          "timestamp": "2024-09-12T09:30:00Z",
+          "latitude": 12.8312,
+          "longitude": 75.3456,
+          "site_id": "ROCKY_REEF_01",
+          "habitat_type": "Rocky Reef",
+          "depth_m": 22,
+          "survey_area_m2": 100,
+          "total_species_count": 35,
+          "total_individual_count": 298,
+          "shannon_diversity_index": 2.98,
+          "simpson_diversity_index": 0.82,
+          "pielou_evenness": 0.71,
+          "dominant_species": "Chromis viridis",
+          "dominant_species_abundance": 89,
+          "rare_species_count": 8,
+          "endemic_species_count": 2,
+          "threatened_species_count": 1,
+          "survey_method": "Visual Census",
+          "visibility_m": 12,
+          "current_strength": "Strong",
+          "coral_coverage_percent": 25,
+          "data_source": "CMLRE Biodiversity Survey",
+          "quality_flag": "A"
+        },
+        {
+          "id": "BIO_003",
+          "timestamp": "2024-09-15T06:45:00Z",
+          "latitude": 8.7456,
+          "longitude": 76.8912,
+          "site_id": "MANGROVE_01",
+          "habitat_type": "Mangrove",
+          "depth_m": 3,
+          "survey_area_m2": 100,
+          "total_species_count": 28,
+          "total_individual_count": 456,
+          "shannon_diversity_index": 2.64,
+          "simpson_diversity_index": 0.78,
+          "pielou_evenness": 0.68,
+          "dominant_species": "Lutjanus argentimaculatus",
+          "dominant_species_abundance": 123,
+          "rare_species_count": 6,
+          "endemic_species_count": 4,
+          "threatened_species_count": 3,
+          "survey_method": "Seine Net",
+          "visibility_m": 2,
+          "current_strength": "Weak",
+          "mangrove_coverage_percent": 85,
+          "data_source": "CMLRE Biodiversity Survey",
+          "quality_flag": "B"
+        }
+      ]
+    },
+
+    "6_molecular_biology_data": {
+      "description": "Molecular biology analysis including protein and genetic markers",
+      "format": "Standardized JSON",
+      "sample_count": 5,
+      "data": [
+        {
+          "id": "MOL_001",
+          "timestamp": "2024-10-01T14:00:00Z",
+          "latitude": 15.2834,
+          "longitude": 73.9673,
+          "sample_id": "TISSUE_001",
+          "species_scientific": "Katsuwonus pelamis",
+          "tissue_type": "Muscle",
+          "analysis_type": "Protein Expression",
+          "protein_name": "Heat Shock Protein 70",
+          "protein_symbol": "HSP70",
+          "expression_level": 145.3,
+          "expression_unit": "ng/mg protein",
+          "stress_condition": "Temperature Stress",
+          "temperature_treatment_c": 32,
+          "control_expression": 89.2,
+          "fold_change": 1.63,
+          "p_value": 0.0023,
+          "gene_sequence": "ATGGCCAAGGCCACGAAGGACCTGGCCAAGGCCACGAAG",
+          "data_source": "CMLRE Molecular Lab",
+          "quality_flag": "A"
+        },
+        {
+          "id": "MOL_002",
+          "timestamp": "2024-10-03T16:30:00Z",
+          "latitude": 12.9141,
+          "longitude": 74.8560,
+          "sample_id": "TISSUE_002",
+          "species_scientific": "Thunnus albacares",
+          "tissue_type": "Liver",
+          "analysis_type": "Enzyme Activity",
+          "enzyme_name": "Catalase",
+          "enzyme_symbol": "CAT",
+          "activity_level": 78.9,
+          "activity_unit": "U/mg protein",
+          "stress_condition": "Hypoxia",
+          "oxygen_treatment_percent": 3.5,
+          "control_activity": 45.6,
+          "fold_change": 1.73,
+          "p_value": 0.0015,
+          "data_source": "CMLRE Molecular Lab",
+          "quality_flag": "A"
+        }
+      ]
+    },
+
+    "7_otolith_morphology_data": {
+      "description": "Fish otolith (ear stone) shape and size measurements for species identification",
+      "format": "Standardized JSON",
+      "sample_count": 8,
+      "data": [
+        {
+          "id": "OTO_001",
+          "timestamp": "2024-11-05T10:00:00Z",
+          "latitude": 15.4909,
+          "longitude": 73.8278,
+          "specimen_id": "FISH_SPEC_001",
+          "species_scientific": "Lutjanus argentimaculatus",
+          "fish_length_cm": 45.3,
+          "fish_weight_g": 1250,
+          "fish_age_years": 4,
+          "otolith_type": "Sagittal",
+          "otolith_side": "Left",
+          "otolith_length_mm": 12.84,
+          "otolith_width_mm": 8.23,
+          "otolith_thickness_mm": 3.45,
+          "otolith_weight_mg": 85.2,
+          "perimeter_mm": 34.7,
+          "area_mm2": 78.3,
+          "shape_factor": 0.645,
+          "roundness": 0.789,
+          "rectangularity": 0.823,
+          "ellipticity": 0.641,
+          "form_factor": 0.856,
+          "aspect_ratio": 1.56,
+          "data_source": "CMLRE Otolith Lab",
+          "quality_flag": "A"
+        },
+        {
+          "id": "OTO_002",
+          "timestamp": "2024-11-06T11:30:00Z",
+          "latitude": 12.9141,
+          "longitude": 74.8560,
+          "specimen_id": "FISH_SPEC_002",
+          "species_scientific": "Epinephelus malabaricus",
+          "fish_length_cm": 62.1,
+          "fish_weight_g": 2850,
+          "fish_age_years": 7,
+          "otolith_type": "Sagittal",
+          "otolith_side": "Right",
+          "otolith_length_mm": 18.45,
+          "otolith_width_mm": 12.34,
+          "otolith_thickness_mm": 5.67,
+          "otolith_weight_mg": 245.8,
+          "perimeter_mm": 52.3,
+          "area_mm2": 167.9,
+          "shape_factor": 0.662,
+          "roundness": 0.743,
+          "rectangularity": 0.789,
+          "ellipticity": 0.669,
+          "form_factor": 0.821,
+          "aspect_ratio": 1.49,
+          "data_source": "CMLRE Otolith Lab",
+          "quality_flag": "A"
+        }
+      ]
+    },
+
+    "8_water_quality_data": {
+      "description": "Comprehensive water quality parameters for ecosystem health assessment",
+      "format": "Standardized JSON",
+      "sample_count": 6,
+      "data": [
+        {
+          "id": "WQ_001",
+          "timestamp": "2024-12-01T08:00:00Z",
+          "latitude": 15.3847,
+          "longitude": 73.8083,
+          "depth_m": 1,
+          "temperature_celsius": 28.7,
+          "salinity_psu": 35.1,
+          "ph": 8.2,
+          "dissolved_oxygen_mg_l": 6.8,
+          "turbidity_ntu": 1.4,
+          "total_suspended_solids_mg_l": 12.3,
+          "nitrate_mg_l": 0.15,
+          "phosphate_mg_l": 0.08,
+          "ammonia_mg_l": 0.02,
+          "silicate_mg_l": 0.45,
+          "chlorophyll_a_ug_l": 2.1,
+          "total_coliform_cfu_100ml": 15,
+          "fecal_coliform_cfu_100ml": 3,
+          "heavy_metals": {
+            "mercury_ug_l": 0.001,
+            "lead_ug_l": 0.005,
+            "cadmium_ug_l": 0.002,
+            "copper_ug_l": 0.015
+          },
+          "data_source": "CMLRE Water Quality Lab",
+          "quality_flag": "A"
+        }
+      ]
+    },
+
+    "9_phytoplankton_data": {
+      "description": "Phytoplankton species composition and abundance data",
+      "format": "Standardized JSON",
+      "sample_count": 5,
+      "data": [
+        {
+          "id": "PHYTO_001",
+          "timestamp": "2024-12-10T09:00:00Z",
+          "latitude": 14.7677,
+          "longitude": 74.2456,
+          "depth_m": 5,
+          "sample_volume_ml": 100,
+          "total_cell_count_per_ml": 1850,
+          "dominant_species": "Skeletonema costatum",
+          "dominant_species_count_per_ml": 467,
+          "species_diversity": [
+            {
+              "species": "Skeletonema costatum",
+              "count_per_ml": 467,
+              "percentage": 25.2
+            },
+            {
+              "species": "Chaetoceros decipiens",
+              "count_per_ml": 334,
+              "percentage": 18.1
+            },
+            {
+              "species": "Thalassiosira subtilis",
+              "count_per_ml": 278,
+              "percentage": 15.0
+            },
+            {
+              "species": "Nitzschia longissima",
+              "count_per_ml": 203,
+              "percentage": 11.0
+            }
+          ],
+          "chlorophyll_a_ug_l": 3.2,
+          "primary_productivity_mg_c_m3_day": 245.7,
+          "cell_size_distribution": {
+            "nano_plankton_percent": 35.6,
+            "micro_plankton_percent": 64.4
+          },
+          "environmental_conditions": {
+            "temperature_c": 28.5,
+            "salinity_psu": 35.2,
+            "ph": 8.1,
+            "dissolved_oxygen_mg_l": 6.9
+          },
+          "data_source": "CMLRE Phytoplankton Lab",
+          "quality_flag": "A"
+        }
+      ]
+    },
+
+    "10_coral_health_data": {
+      "description": "Coral reef health assessment including bleaching and disease data",
+      "format": "Standardized JSON",
+      "sample_count": 4,
+      "data": [
+        {
+          "id": "CORAL_001",
+          "timestamp": "2024-12-15T10:30:00Z",
+          "latitude": 15.2556,
+          "longitude": 73.9541,
+          "depth_m": 12,
+          "site_name": "Netrani Island Reef",
+          "transect_length_m": 50,
+          "coral_coverage_percent": 68.4,
+          "live_coral_percent": 56.2,
+          "dead_coral_percent": 12.2,
+          "bleached_coral_percent": 8.5,
+          "diseased_coral_percent": 3.1,
+          "dominant_coral_species": "Acropora formosa",
+          "coral_species_count": 15,
+          "coral_diversity_index": 2.34,
+          "fish_abundance_per_m2": 12.7,
+          "algae_coverage_percent": 15.3,
+          "water_temperature_c": 29.8,
+          "thermal_stress_days": 7,
+          "visibility_m": 15,
+          "current_strength": "Moderate",
+          "human_impact_score": 2.1,
+          "conservation_status": "Good",
+          "threats_identified": ["Crown-of-thorns starfish", "Fishing pressure"],
+          "data_source": "CMLRE Coral Reef Survey",
+          "quality_flag": "A"
+        },
+        {
+          "id": "CORAL_002",
+          "timestamp": "2024-12-16T11:45:00Z",
+          "latitude": 14.8923,
+          "longitude": 74.1234,
+          "depth_m": 8,
+          "site_name": "Murdeshwar Reef",
+          "transect_length_m": 50,
+          "coral_coverage_percent": 45.7,
+          "live_coral_percent": 32.3,
+          "dead_coral_percent": 13.4,
+          "bleached_coral_percent": 15.6,
+          "diseased_coral_percent": 6.2,
+          "dominant_coral_species": "Porites lutea",
+          "coral_species_count": 11,
+          "coral_diversity_index": 1.89,
+          "fish_abundance_per_m2": 8.4,
+          "algae_coverage_percent": 28.7,
+          "water_temperature_c": 31.2,
+          "thermal_stress_days": 15,
+          "visibility_m": 10,
+          "current_strength": "Weak",
+          "human_impact_score": 3.7,
+          "conservation_status": "Fair",
+          "threats_identified": ["Thermal stress", "Sedimentation", "Tourism pressure"],
+          "data_source": "CMLRE Coral Reef Survey",
+          "quality_flag": "B"
+        }
+      ]
+    }
+  },
+
+  "data_integration_examples": {
+    "cross_domain_correlations": [
+      {
+        "correlation_id": "TEMP_FISH_CATCH",
+        "description": "Temperature vs Fish Catch Analysis",
+        "oceanographic_data": "CTD_AS_001",
+        "fisheries_data": "FISH_001",
+        "correlation_coefficient": 0.78,
+        "p_value": 0.002,
+        "finding": "Higher sea surface temperatures correlate with increased skipjack tuna catches"
+      },
+      {
+        "correlation_id": "EDNA_BIODIVERSITY",
+        "description": "eDNA Detection vs Biodiversity Index",
+        "edna_data": "EDNA_001",
+        "biodiversity_data": "BIO_001",
+        "correlation_coefficient": 0.85,
+        "p_value": 0.001,
+        "finding": "Higher eDNA species detection correlates strongly with visual biodiversity counts"
+      }
+    ]
+  },
+
+  "api_integration_templates": {
+    "global_fishing_watch_integration": {
+      "endpoint_example": "https://gateway.api.globalfishingwatch.org/v2/vessels",
+      "parameters": {
+        "vessels": "vessel_id",
+        "start_date": "2024-01-01T00:00:00.000Z",
+        "end_date": "2024-12-31T23:59:59.999Z",
+        "format": "json"
+      },
+      "response_mapping": {
+        "vessel_id": "vessel_id",
+        "timestamp": "timestamp",
+        "lat": "latitude",
+        "lon": "longitude",
+        "fishing_hours": "fishing_duration_hours",
+        "speed_knots": "vessel_speed_knots"
+      }
+    }
+  },
+
+  "visualization_recommendations": {
+    "maps": [
+      {
+        "type": "Heat Map",
+        "data_source": "oceanographic_data",
+        "parameters": ["temperature", "latitude", "longitude"],
+        "description": "Sea surface temperature distribution"
+      },
+      {
+        "type": "Vessel Tracking",
+        "data_source": "fisheries_data",
+        "parameters": ["vessel_id", "latitude", "longitude", "timestamp"],
+        "description": "Real-time fishing vessel movements"
+      },
+      {
+        "type": "Biodiversity Hotspots",
+        "data_source": "biodiversity_data",
+        "parameters": ["shannon_diversity_index", "latitude", "longitude"],
+        "description": "Marine biodiversity distribution"
+      }
+    ],
+    "charts": [
+      {
+        "type": "Time Series",
+        "data_source": "oceanographic_data",
+        "x_axis": "timestamp",
+        "y_axis": "temperature_celsius",
+        "description": "Temperature trends over time"
+      },
+      {
+        "type": "Scatter Plot",
+        "data_source": "taxonomy_data",
+        "x_axis": "length_cm",
+        "y_axis": "weight_g",
+        "description": "Length-weight relationships"
+      },
+      {
+        "type": "Bar Chart",
+        "data_source": "fisheries_data",
+        "x_axis": "species_common",
+        "y_axis": "catch_weight_kg",
+        "description": "Species-wise catch comparison"
+      }
+    ]
+  },
+
+  "data_quality_metrics": {
+    "completeness": 0.94,
+    "accuracy": 0.96,
+    "consistency": 0.92,
+    "timeliness": 0.89,
+    "total_records": 50000,
+    "validated_records": 47800,
+    "flagged_records": 1200,
+    "duplicate_records": 150
+  }
+}
