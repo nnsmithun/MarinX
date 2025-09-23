@@ -170,7 +170,7 @@ const Landing = () => {
 
             {/* Subtitle */}
             <p className="hero-subtitle text-xl md:text-2xl text-slate-200 mb-12 max-w-4xl mx-auto leading-relaxed">
-              Unifying India's oceanographic, fisheries, and molecular biodiversity data 
+              Unifying India&apos;s oceanographic, fisheries, and molecular biodiversity data 
               into a single intelligent platform for sustainable marine ecosystem management
             </p>
 
@@ -190,7 +190,7 @@ const Landing = () => {
               </h2>
               <p className="text-lg text-slate-200 mb-6 leading-relaxed">
                 The Centre for Marine Living Resources and Ecology (CMLRE), Kochi, operates under the Ministry of Earth Sciences 
-                as India's premier institution for ocean development activities, focusing on mapping, assessing, and managing 
+                as India&apos;s premier institution for ocean development activities, focusing on mapping, assessing, and managing 
                 marine living resources in the Indian Exclusive Economic Zone.
               </p>
               <p className="text-lg text-slate-200 leading-relaxed">
@@ -210,7 +210,7 @@ const Landing = () => {
                 
                     <div className="text-7xl mb-6 filter drop-shadow-lg"></div>
                     <h3 className="text-3xl font-bold text-amber-400 mb-3">Marine Excellence</h3>
-                    <p className="text-slate-200 text-lg">Advancing India's Blue Economy</p>
+                    <p className="text-slate-200 text-lg">Advancing India&apos;s Blue Economy</p>
                     <div className="mt-6 grid grid-cols-2 gap-4 text-center">
                       <div className="bg-indigo-800/30 rounded-xl p-3 border border-indigo-500/20">
                         <div className="text-2xl font-bold text-indigo-400">7,517</div>
@@ -237,7 +237,7 @@ const Landing = () => {
               The Challenge
             </h2>
             <p className="text-xl text-slate-200 max-w-4xl mx-auto leading-relaxed">
-              India's marine datasets are vast, complex, and fragmented across isolated systems, 
+              India&apos;s marine datasets are vast, complex, and fragmented across isolated systems, 
               creating barriers to integrated analysis and real-time decision-making.
             </p>
           </div>
@@ -366,7 +366,7 @@ const Landing = () => {
             National Impact
           </h2>
           <p className="text-xl text-slate-200 mb-16 max-w-4xl mx-auto leading-relaxed">
-            This platform will serve as India's national marine data backbone, empowering scientific communities 
+            This platform will serve as India&apos;s national marine data backbone, empowering scientific communities 
             with next-generation tools for holistic marine ecosystem assessment.
           </p>
 
