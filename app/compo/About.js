@@ -78,7 +78,7 @@ const About = () => {
               Founded with the vision of revolutionizing how we understand and protect our oceans, our team brings together researchers, engineers, and designers who share a passion for marine conservation and technological innovation. We leverage advanced analytics, machine learning, and real-time data processing to provide unprecedented insights into marine ecosystems and vessel activities.
             </p>
             <p>
-              Our platform serves researchers, environmentalists, policy makers, and marine industry professionals by transforming complex oceanographic data into actionable intelligence. Through collaborative research and innovative technology, we're working towards a more sustainable and informed approach to marine resource management.
+              Our platform serves researchers, environmentalists, policy makers, and marine industry professionals by transforming complex oceanographic data into actionable intelligence. Through collaborative research and innovative technology, we are working towards a more sustainable and informed approach to marine resource management.
             </p>
           </div>
         </div>

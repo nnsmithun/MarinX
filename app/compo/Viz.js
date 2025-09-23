@@ -479,7 +479,7 @@ const Viz = () => {
           </span>
         </h1>
         <p className="text-xl text-slate-300 text-center max-w-4xl mx-auto leading-relaxed">
-          Interactive visualization of oceanographic, fisheries, and taxonomy datasets from India's marine ecosystem
+          Interactive visualization of oceanographic, fisheries, and taxonomy datasets from India s marine ecosystem
         </p>
       </div>
 
