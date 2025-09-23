@@ -170,7 +170,7 @@ const Landing = () => {
 
             {/* Subtitle */}
             <p className="hero-subtitle text-xl md:text-2xl text-slate-200 mb-12 max-w-4xl mx-auto leading-relaxed">
-              Unifying India s oceanographic, fisheries, and molecular biodiversity data 
+              Unifying India's oceanographic, fisheries, and molecular biodiversity data 
               into a single intelligent platform for sustainable marine ecosystem management
             </p>
 
